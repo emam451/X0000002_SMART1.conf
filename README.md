@@ -1,0 +1,2 @@
+# X0000002_SMART1.conf
+TunSafe
